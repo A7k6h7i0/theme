@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..900&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -14,15 +14,15 @@
   }
 
   body {
-    @apply font-body text-ink antialiased;
+    @apply font-body text-cream antialiased;
     margin: 0;
     min-height: 100vh;
     overflow-x: hidden;
     background:
-      radial-gradient(circle at top left, rgba(143, 175, 155, 0.18), transparent 24%),
-      radial-gradient(circle at 80% 10%, rgba(201, 111, 74, 0.14), transparent 20%),
-      radial-gradient(circle at 90% 70%, rgba(24, 55, 43, 0.12), transparent 22%),
-      linear-gradient(180deg, #0f221b 0%, #17372b 22%, #efe6d6 60%, #dfe8db 100%);
+      radial-gradient(circle at 14% 8%, rgba(168, 208, 191, 0.16), transparent 20%),
+      radial-gradient(circle at 86% 12%, rgba(201, 111, 74, 0.14), transparent 18%),
+      radial-gradient(circle at 50% 100%, rgba(15, 34, 27, 0.78), transparent 28%),
+      linear-gradient(180deg, #07100c 0%, #0b1712 18%, #10241c 38%, #efe8dc 38%, #ece4d7 100%);
   }
 
   #root {
@@ -43,55 +43,60 @@
 
 @layer components {
   .glass-panel {
-    @apply rounded-[28px] border shadow-glow backdrop-blur-xl;
+    @apply rounded-[30px] border shadow-glow backdrop-blur-xl;
     border-color: rgba(168, 208, 191, 0.16);
-    background: rgba(23, 55, 43, 0.84);
+    background:
+      radial-gradient(circle at top left, rgba(168, 208, 191, 0.08), transparent 34%),
+      linear-gradient(180deg, rgba(17, 38, 29, 0.92), rgba(8, 17, 13, 0.92));
     color: #f4ebdc;
   }
 
   .light-panel {
-    @apply rounded-[28px] border shadow-[0_12px_40px_rgba(24,34,27,0.08)] backdrop-blur-xl;
+    @apply rounded-[30px] border shadow-[0_20px_60px_rgba(8,18,14,0.12)] backdrop-blur-xl;
     border-color: rgba(24, 55, 43, 0.08);
-    background: rgba(233, 224, 207, 0.78);
+    background:
+      radial-gradient(circle at top left, rgba(255, 255, 255, 0.18), transparent 30%),
+      rgba(239, 230, 215, 0.86);
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] backdrop-blur;
+    @apply inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs font-bold uppercase tracking-[0.26em] backdrop-blur;
     border-color: rgba(168, 208, 191, 0.18);
-    background: rgba(15, 34, 27, 0.78);
+    background: rgba(8, 17, 13, 0.82);
     color: #a8d0bf;
   }
 
   .section-title {
-    @apply font-display text-4xl leading-none tracking-tight md:text-6xl;
-    color: #18201b;
+    @apply font-display text-4xl leading-[0.9] tracking-tight md:text-6xl;
+    color: #f7f0e6;
   }
 
   .section-copy {
     @apply mt-5 max-w-3xl text-base leading-8 md:text-lg;
-    color: rgba(24, 32, 27, 0.74);
+    color: rgba(244, 235, 220, 0.76);
   }
 
   .primary-btn {
-    @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-bold text-cream shadow-[0_18px_36px_rgba(17,28,22,0.18)] transition duration-300 hover:-translate-y-1;
-    background: linear-gradient(135deg, #c96f4a 0%, #18372b 100%);
+    @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-bold text-cream shadow-[0_18px_36px_rgba(17,28,22,0.2)] transition duration-300 hover:-translate-y-1;
+    background:
+      linear-gradient(135deg, rgba(201, 111, 74, 1) 0%, rgba(168, 208, 191, 0.2) 52%, rgba(24, 55, 43, 1) 100%);
   }
 
   .secondary-btn {
     @apply inline-flex items-center justify-center rounded-full border px-6 py-3 text-sm font-bold text-cream transition duration-300 hover:-translate-y-1;
     border-color: rgba(168, 208, 191, 0.18);
-    background: rgba(15, 34, 27, 0.74);
+    background: rgba(8, 17, 13, 0.76);
   }
 
   .input-field {
     @apply w-full rounded-2xl border px-4 py-3 text-sm outline-none transition placeholder:text-slate-400 focus:ring-4 focus:ring-mint/10;
     border-color: rgba(168, 208, 191, 0.14);
-    background: rgba(15, 34, 27, 0.82);
+    background: rgba(8, 17, 13, 0.82);
     color: #f4ebdc;
   }
 
   .gradient-text {
-    background: linear-gradient(90deg, #a8d0bf 0%, #7fbf9b 36%, #c96f4a 100%);
+    background: linear-gradient(90deg, #f4ebdc 0%, #a8d0bf 32%, #c96f4a 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -101,7 +106,27 @@
     background:
       radial-gradient(circle at 20% 20%, rgba(143, 175, 155, 0.18), transparent 26%),
       radial-gradient(circle at 80% 30%, rgba(201, 111, 74, 0.18), transparent 18%),
-      linear-gradient(145deg, rgba(23, 55, 43, 0.95), rgba(37, 70, 54, 0.9));
+      linear-gradient(145deg, rgba(23, 55, 43, 0.96), rgba(11, 23, 18, 0.96));
+  }
+
+  .hero-panel {
+    @apply rounded-[36px] border backdrop-blur-xl;
+    border-color: rgba(168, 208, 191, 0.12);
+    background:
+      radial-gradient(circle at 18% 18%, rgba(168, 208, 191, 0.12), transparent 24%),
+      radial-gradient(circle at 82% 14%, rgba(201, 111, 74, 0.12), transparent 22%),
+      linear-gradient(145deg, rgba(13, 27, 21, 0.96), rgba(7, 13, 10, 0.98));
+  }
+
+  .soft-panel {
+    @apply rounded-[28px] border backdrop-blur-xl;
+    border-color: rgba(168, 208, 191, 0.1);
+    background: rgba(17, 38, 29, 0.55);
+  }
+
+  .label-line {
+    @apply text-xs font-bold uppercase tracking-[0.34em];
+    color: rgba(168, 208, 191, 0.76);
   }
 }
 

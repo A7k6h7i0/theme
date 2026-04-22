@@ -14,8 +14,8 @@ export default {
         ink: "#18201b",
       },
       fontFamily: {
-        display: ["Cormorant Garamond", "Georgia", "serif"],
-        body: ["Manrope", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["Fraunces", "Georgia", "serif"],
+        body: ["Space Grotesk", "Manrope", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       boxShadow: {
         glow: "0 20px 70px rgba(24, 55, 43, 0.18)",
